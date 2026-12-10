@@ -92,7 +92,7 @@ const highlights = ['Nutrición, progreso físico e hidratación', 'Asistente vi
 .row { display: flex; justify-content: space-between; align-items: center; }
 .body h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.03em; }
 .go { width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); font-size: 0.8rem; transition: all 0.3s; }
-.item:hover .go { background: var(--accent); border-color: var(--accent); color: #fff; }
+.item:hover .go { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .body p { color: var(--ink-2); font-size: 0.86rem; }
 .foot { margin-top: auto; padding-top: 0.75rem; display: flex; justify-content: space-between; gap: 0.75rem; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.06em; }
 .kind { color: var(--muted); white-space: nowrap; }

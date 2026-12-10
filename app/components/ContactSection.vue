@@ -226,7 +226,7 @@ async function send() {
   transition: all 0.2s;
 }
 .topic:hover { border-color: var(--accent-2); color: var(--c-fg); }
-.topic.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.topic.on { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .topic input { position: absolute; opacity: 0; pointer-events: none; }
 .topic:has(input:focus-visible) { outline: 2px solid var(--accent-2); outline-offset: 2px; }
 
@@ -236,7 +236,7 @@ async function send() {
 
 .send { align-self: flex-start; }
 .btn-light { background: var(--c-fg); color: var(--c-bg); }
-.btn-light:hover:not(:disabled) { background: var(--accent); color: #fff; }
+.btn-light:hover:not(:disabled) { background: var(--accent); color: var(--on-accent); }
 .btn-light:disabled { opacity: 0.7; cursor: wait; }
 .btn-ghost { border: 1px solid color-mix(in srgb, var(--c-fg) 25%, transparent); color: var(--c-fg); }
 .btn-ghost:hover { border-color: var(--c-fg); }

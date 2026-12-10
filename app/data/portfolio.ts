@@ -223,6 +223,7 @@ export const projects = [
     image: '/img/Terminal/Terminal.png',
     tags: ['HTML', 'CSS', 'JavaScript'],
     text: 'Simulador interactivo de consola macOS/Linux con comandos reales e interfaz estilo macOS.',
+    live: 'https://recursos.rodrigoaravena.cl/terminal-mac/',
     code: 'https://github.com/rodrigog898/recursos-html/tree/main/terminal-mac',
   },
   {
@@ -230,6 +231,7 @@ export const projects = [
     image: '/img/Planeta/planeta.gif',
     tags: ['Canvas', 'JavaScript'],
     text: 'Planeta Tierra con partículas luminosas orbitando y rotación fluida, sin librerías externas.',
+    live: 'https://recursos.rodrigoaravena.cl/planeta/',
     code: 'https://github.com/rodrigog898/recursos-html/tree/main/planeta',
   },
 ] as { title: string; image: string; tags: string[]; text: string; live?: string; code?: string; wide?: boolean }[]
@@ -263,3 +265,24 @@ export const courses = [
   { title: 'Power BI: Data Secure, Governance & Workspace Mgmt.', issuer: 'Whizlabs', date: 'Ago 2025', url: 'https://www.coursera.org/account/accomplishments/verify/A64RJZ8YGLUY' },
   { title: 'Power BI: Data Visualization and Analysis', issuer: 'Whizlabs', date: 'Ago 2025', url: 'https://www.coursera.org/account/accomplishments/verify/S6SGEVGIPC6I' },
 ] as { title: string; issuer: string; date?: string; url?: string }[]
+
+// Sitios desplegados en Railway que se muestran embebidos en /demos.
+// embed: false → el sitio no permite iframes (X-Frame-Options), se abre en pestaña nueva.
+export type Demo = { id: string; title: string; url: string; text: string; group: string; embed?: boolean }
+
+export const demos: Demo[] = [
+  { id: 'devorux', group: 'Proyectos', title: 'Devorux', url: 'https://devorux.rodrigoaravena.cl/', text: 'Sitio corporativo de estudio digital.' },
+  { id: 'health', group: 'Proyectos', title: 'Devorux Health', url: 'https://health.rodrigoaravena.cl/health', text: 'Plataforma de salud y nutrición.' },
+  { id: 'wealthwise', group: 'Proyectos', title: 'WealthWise', url: 'https://wealthwise.rodrigoaravena.cl/', text: 'Gestión de finanzas personales.' },
+  { id: 'escaneaweb', group: 'Proyectos', title: 'EscaneaWeb', url: 'https://skong.rodrigoaravena.cl/', text: 'Escáner de seguridad web.', embed: false },
+  { id: 'churrasqueria', group: 'Proyectos', title: 'Churrasquería', url: 'https://churrasqueria.rodrigoaravena.cl/', text: 'Sitio para restaurante.' },
+  { id: 'asistente', group: 'Proyectos', title: 'Asistente OpenAI', url: 'https://asistenteopenai.rodrigoaravena.cl/', text: 'Asistente virtual con OpenAI.' },
+  { id: 'peludo', group: 'Proyectos', title: 'Ayuda a un Peludo', url: 'https://mi-primera-web-production-f5f6514d.up.railway.app/', text: 'Mi primera web: ONG de mascotas.' },
+  { id: 'terminal', group: 'Recursos HTML', title: 'Terminal Mac', url: 'https://recursos.rodrigoaravena.cl/terminal-mac/', text: 'Simulador de consola macOS/Linux.' },
+  { id: 'planeta', group: 'Recursos HTML', title: 'Animación Planeta', url: 'https://recursos.rodrigoaravena.cl/planeta/', text: 'Planeta con partículas en Canvas.' },
+  { id: 'astronauta', group: 'Recursos HTML', title: '404 Astronauta', url: 'https://recursos.rodrigoaravena.cl/404-astronauta/', text: 'Página 404 animada.' },
+  { id: 'cuadricula', group: 'Recursos HTML', title: 'Fondo cuadrícula', url: 'https://recursos.rodrigoaravena.cl/background-cuadricula/', text: 'Fondo de cuadrícula interactivo.' },
+  { id: 'cartas', group: 'Recursos HTML', title: 'Juego de cartas', url: 'https://recursos.rodrigoaravena.cl/juego-de-cartas/', text: 'Juego de cartas temático de Halloween.' },
+  { id: 'login', group: 'Recursos HTML', title: 'Login', url: 'https://recursos.rodrigoaravena.cl/login/', text: 'Pantalla de inicio de sesión de WealthWise.' },
+  { id: 'island', group: 'Recursos HTML', title: 'Nav Dynamic Island', url: 'https://recursos.rodrigoaravena.cl/nav-dynamic-island/', text: 'Navegación con íconos y tooltips.' },
+]

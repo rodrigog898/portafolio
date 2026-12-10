@@ -2,11 +2,12 @@
 import { profile } from '~/data/portfolio'
 
 const links = [
-  { href: '#experiencia', label: 'Experiencia' },
-  { href: '#capacidades', label: 'Capacidades' },
-  { href: '#proyectos', label: 'Proyectos' },
-  { href: '#stack', label: 'Stack' },
-  { href: '#formacion', label: 'Formación' },
+  { href: '/#experiencia', label: 'Experiencia' },
+  { href: '/#capacidades', label: 'Capacidades' },
+  { href: '/#proyectos', label: 'Proyectos' },
+  { href: '/#stack', label: 'Stack' },
+  { href: '/#formacion', label: 'Formación' },
+  { href: '/demos', label: 'Demos' },
 ]
 
 const scrolled = ref(false)
@@ -33,7 +34,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
 <template>
   <header class="nav" :class="{ scrolled }">
     <div class="bar">
-      <a href="#top" class="brand" @click="open = false">
+      <a href="/#top" class="brand" @click="open = false">
         <SiteLogo />
       </a>
 
@@ -46,7 +47,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
           <svg v-if="!dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
           <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
         </button>
-        <a href="#contacto" class="btn btn-ink cta">Contactar</a>
+        <a href="/#contacto" class="btn btn-ink cta">Contactar</a>
         <button class="burger" :aria-expanded="open" aria-label="Menú" @click="open = !open">
           <span :class="{ x: open }" /><span :class="{ x: open }" />
         </button>
@@ -56,7 +57,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
     <div class="sheet" :class="{ open }">
       <nav>
         <a
-          v-for="(l, i) in [...links, { href: '#contacto', label: 'Contacto' }]"
+          v-for="(l, i) in [...links, { href: '/#contacto', label: 'Contacto' }]"
           :key="l.href"
           :href="l.href"
           :style="{ transitionDelay: open ? `${i * 60 + 80}ms` : '0ms' }"

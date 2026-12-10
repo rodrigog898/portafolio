@@ -47,7 +47,7 @@ const icons = [
 .cap-top { display: flex; justify-content: space-between; align-items: center; }
 .ic { width: 2.6rem; height: 2.6rem; border-radius: 12px; display: grid; place-items: center; background: var(--soft); color: var(--accent); transition: background 0.3s, color 0.3s; }
 .ic svg { width: 1.2rem; height: 1.2rem; }
-.cap:hover .ic { background: var(--accent); color: #fff; }
+.cap:hover .ic { background: var(--accent); color: var(--on-accent); }
 .n { font-size: 0.7rem; color: var(--muted); }
 .cap h3 { margin-top: 2.5rem; font-size: 1.35rem; font-weight: 500; letter-spacing: -0.03em; }
 .sub { font-size: 0.8rem; color: var(--accent); margin-top: 0.15rem; }

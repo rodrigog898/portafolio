@@ -139,7 +139,7 @@ const select = (company: string) => { active.value = experience.findIndex(e => e
 .f1 { left: -16%; top: 10%; }
 .f2 { right: -12%; top: 40%; flex-direction: row; align-items: center; gap: 0.6rem; animation-delay: -2s; }
 .f3 { left: -4%; bottom: -2%; flex-direction: row; align-items: center; gap: 0.6rem; animation-delay: -4s; }
-.hire-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: #fff; flex-shrink: 0; }
+.hire-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: var(--on-accent); flex-shrink: 0; }
 .hire-ic svg { width: 17px; height: 17px; }
 .hire-txt { display: flex; flex-direction: column; gap: 0.15rem; }
 .hire .arrow { display: inline-block; color: var(--accent); transition: transform 0.3s var(--ease); }

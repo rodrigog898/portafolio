@@ -7,6 +7,7 @@ const cols = [
     { label: 'Capacidades', href: '#capacidades' },
     { label: 'Proyectos', href: '#proyectos' },
     { label: 'Formación', href: '#formacion' },
+    { label: 'Demos en vivo', href: '/demos' },
   ] },
   { title: 'Contacto', links: [
     { label: 'Email', href: `mailto:${profile.email}` },

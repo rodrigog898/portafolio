@@ -21,9 +21,9 @@
 
 - Tomo (https://tomo.cl/): robot de escritorio con IA hecho en Chile.
 - Pomokin (https://apps.apple.com/cl/app/pomokin-pomodoro-y-enfoque/id6829884053): app de iPhone en SwiftUI publicada en la App Store, pomodoro con criaturas coleccionables.
-- EscaneaWeb (https://escaneaweb.devorux.com/): escáner de seguridad web con informe y contraste de versiones con CVE.
-- Devorux Health (https://health.devorux.com/health): plataforma de salud y nutrición con suscripciones en Stripe.
-- Devorux (https://devorux.com): sitio corporativo de estudio digital.
+- EscaneaWeb (https://skong.rodrigoaravena.cl/): escáner de seguridad web con informe y contraste de versiones con CVE.
+- Devorux Health (https://health.rodrigoaravena.cl/health): plataforma de salud y nutrición con suscripciones en Stripe.
+- Devorux (https://devorux.rodrigoaravena.cl/): sitio corporativo de estudio digital.
 
 ## Stack
 

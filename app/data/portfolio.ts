@@ -193,7 +193,7 @@ export const projects = [
     image: '/img/devorux/preview.png',
     tags: ['Web corporativa', 'Diseño web'],
     text: 'Sitio corporativo para un estudio digital: servicios, propuesta de valor y proceso de trabajo con una experiencia clara y orientada a conversión.',
-    live: 'https://devorux.com',
+    live: 'https://devorux.rodrigoaravena.cl/',
   },
   {
     title: 'EscaneaWeb',
@@ -201,7 +201,7 @@ export const projects = [
     tags: ['Nuxt', 'Seguridad', 'CVE'],
     text: 'Escáner de seguridad web: ingresas una URL y en minutos entrega un informe de lo que la página deja ver, cabeceras, software expuesto y versiones contrastadas con CVE.',
     wide: true,
-    live: 'https://escaneaweb.devorux.com/',
+    live: 'https://skong.rodrigoaravena.cl/',
     code: 'https://github.com/rodrigog898/EscaneaWeb-front',
   },
   {
@@ -209,28 +209,28 @@ export const projects = [
     image: '/img/devorux-health/preview.png',
     tags: ['Salud', 'Stripe', 'Web App'],
     text: 'Plataforma de salud y nutrición: nutrición, progreso físico e hidratación en paneles claros, asistente Olivia y suscripciones con Stripe.',
-    live: 'https://health.devorux.com/health',
+    live: 'https://health.rodrigoaravena.cl/health',
   },
   {
     title: 'WealthWise',
     image: '/img/wealthwise/home.png',
     tags: ['React', 'Finanzas'],
     text: 'Gestión inteligente de finanzas personales: controla gastos, administra deudas y optimiza tu presupuesto.',
-    live: 'https://rodrigoaravena.vexy.host/WealthWise',
+    live: 'https://wealthwise.rodrigoaravena.cl/',
   },
   {
     title: 'Terminal Mac',
     image: '/img/Terminal/Terminal.png',
     tags: ['HTML', 'CSS', 'JavaScript'],
     text: 'Simulador interactivo de consola macOS/Linux con comandos reales e interfaz estilo macOS.',
-    code: 'https://github.com/rodrigog898/recursos-html/tree/main/Terminal%20Mac',
+    code: 'https://github.com/rodrigog898/recursos-html/tree/main/terminal-mac',
   },
   {
     title: 'Animación Planeta',
     image: '/img/Planeta/planeta.gif',
     tags: ['Canvas', 'JavaScript'],
     text: 'Planeta Tierra con partículas luminosas orbitando y rotación fluida, sin librerías externas.',
-    code: 'https://github.com/rodrigog898/recursos-html/tree/main/Planeta%20Animacion',
+    code: 'https://github.com/rodrigog898/recursos-html/tree/main/planeta',
   },
 ] as { title: string; image: string; tags: string[]; text: string; live?: string; code?: string; wide?: boolean }[]
 

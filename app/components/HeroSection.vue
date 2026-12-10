@@ -19,6 +19,7 @@ const select = (company: string) => { active.value = experience.findIndex(e => e
         <span v-reveal class="badge"><i class="dot-live" />Disponible para nuevos desafíos</span>
 
         <h1 v-reveal="80" class="title">
+          <span class="who">Rodrigo Aravena · Desarrollador Full Stack</span>
           Software que<br>llega a <em>producción.</em>
         </h1>
 
@@ -117,6 +118,17 @@ const select = (company: string) => { active.value = experience.findIndex(e => e
   font-weight: 400;
   line-height: 0.98;
   letter-spacing: -0.045em;
+}
+.title .who {
+  display: block;
+  margin-bottom: 1.1rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 .title em {
   font-style: normal;

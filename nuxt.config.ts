@@ -1,7 +1,7 @@
 const SITE = 'https://rodrigoaravena.cl'
-const TITLE = 'Rodrigo Aravena Cornejo — Desarrollador Full Stack en Chile'
+const TITLE = 'Rodrigo Aravena · Desarrollador Full Stack en Chile'
 const DESCRIPTION =
-  'Rodrigo Aravena Cornejo es Ingeniero en Informática y desarrollador Full Stack en Santiago de Chile. '
+  'Rodrigo Aravena (Rodrigo Aravena Cornejo), Ingeniero en Informática y desarrollador Full Stack en Santiago de Chile. '
   + 'Construye aplicaciones web, APIs, soluciones con IA y datos en Google Cloud con Python, Node.js, Angular, React y Nuxt.'
 
 // Structured data (schema.org) so Google and AI assistants know who this page is about

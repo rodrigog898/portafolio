@@ -68,22 +68,24 @@ export default defineNuxtConfig({
   },
   app: {
     head: {
-      htmlAttrs: { lang: 'es' },
+      htmlAttrs: { 'lang': 'es', 'data-theme': 'dark' },
       title: TITLE,
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'description', content: DESCRIPTION },
         { name: 'author', content: 'Rodrigo Aravena Cornejo' },
         { name: 'robots', content: 'index, follow, max-image-preview:large' },
-        { name: 'theme-color', content: '#f7f6f3' },
+        { name: 'theme-color', content: '#0d0d0f' },
         // Open Graph / social previews
         { property: 'og:type', content: 'profile' },
         { property: 'og:locale', content: 'es_CL' },
         { property: 'og:site_name', content: 'Rodrigo Aravena' },
-        { property: 'og:url', content: SITE },
+        { property: 'og:url', content: `${SITE}/` },
         { property: 'og:title', content: TITLE },
         { property: 'og:description', content: DESCRIPTION },
-        { property: 'og:image', content: `${SITE}/og.png` },
+        { property: 'og:image', content: `${SITE}/og.png?v=2` },
+        { property: 'og:image:secure_url', content: `${SITE}/og.png?v=2` },
+        { property: 'og:image:type', content: 'image/png' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
         { property: 'og:image:alt', content: 'Rodrigo Aravena — Desarrollador Full Stack' },
@@ -92,10 +94,12 @@ export default defineNuxtConfig({
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: TITLE },
         { name: 'twitter:description', content: DESCRIPTION },
-        { name: 'twitter:image', content: `${SITE}/og.png` },
+        { name: 'twitter:image', content: `${SITE}/og.png?v=2` },
+        { name: 'twitter:image:alt', content: 'Rodrigo Aravena — Desarrollador Full Stack' },
       ],
       script: [
-        { innerHTML: "try{var t=localStorage.getItem('theme');if(t==='dark')document.documentElement.dataset.theme='dark'}catch(e){}" },
+        // Dark by default; only switch to light if the visitor chose it before
+        { innerHTML: "try{if(localStorage.getItem('theme')==='light')delete document.documentElement.dataset.theme}catch(e){}" },
         { type: 'application/ld+json', innerHTML: JSON.stringify(jsonLd) },
       ],
       link: [

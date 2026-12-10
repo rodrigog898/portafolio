@@ -32,7 +32,15 @@ const host = (url: string) => url.replace(/^https?:\/\//, '').replace(/\/$/, '')
 const title = 'Demos en vivo — Rodrigo Aravena'
 const description = 'Proyectos y recursos de Rodrigo Aravena desplegados en producción, para probarlos directamente desde el navegador.'
 useHead({ title, link: [{ rel: 'canonical', href: `${SITE}/demos` }] })
-useSeoMeta({ description, ogTitle: title, ogDescription: description, ogUrl: `${SITE}/demos` })
+useSeoMeta({
+  description,
+  ogType: 'website',
+  ogTitle: title,
+  ogDescription: description,
+  ogUrl: `${SITE}/demos`,
+  twitterTitle: title,
+  twitterDescription: description,
+})
 </script>
 
 <template>

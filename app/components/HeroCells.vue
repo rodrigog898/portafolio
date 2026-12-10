@@ -17,7 +17,7 @@ onMounted(() => {
   let w = 0
   let h = 0
   let cells: Cell[] = []
-  let colors = { a: '#0aa2bd', b: '#a5f3fc' }
+  let colors = { a: '#111113', b: '#b9b6b0' }
   let boost = 1 // dark theme needs a bit more opacity to read
 
   const readColors = () => {

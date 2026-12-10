@@ -120,7 +120,7 @@ const select = (company: string) => { active.value = experience.findIndex(e => e
 }
 .title em {
   font-style: normal;
-  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #ff8a3d));
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 45%, #9fd9b9));
   -webkit-background-clip: text; background-clip: text;
   color: transparent;
 }

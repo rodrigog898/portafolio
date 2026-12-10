@@ -100,8 +100,8 @@ export default defineNuxtConfig({
       ],
       link: [
         { rel: 'canonical', href: `${SITE}/` },
-        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg?v=3' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png?v=3' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

@@ -11,10 +11,10 @@
   --muted: #86868f;
   --line: #e4e0dc;
   --line-2: #d3cdc8;
-  --accent: #111113;
+  --accent: #2f6b4f;
   --on-accent: #ffffff;
-  --accent-2: #b9b6b0;
-  --soft: #ebe9e5;
+  --accent-2: #a9c4b5;
+  --soft: #e6eee9;
   --green: #00c758;
   --shadow: 0 1px 2px rgba(15, 15, 18, 0.04), 0 8px 24px -12px rgba(15, 15, 18, 0.12);
 
@@ -36,10 +36,10 @@
   --muted: #85839a;
   --line: #24222a;
   --line-2: #3a3440;
-  --accent: #f2f2f4;
+  --accent: #8fbfa5;
   --on-accent: #0d0d0f;
-  --accent-2: #5c5a66;
-  --soft: #1c1c21;
+  --accent-2: #3d5a4a;
+  --soft: #15201a;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
   color-scheme: dark;
 }
@@ -127,7 +127,7 @@ strong { font-weight: 600; color: var(--ink); }
 .btn svg { width: 0.95rem; height: 0.95rem; transition: transform 0.25s var(--ease); }
 .btn:hover svg { transform: translateX(2px); }
 .btn-ink { background: var(--ink); color: var(--bg); }
-.btn-ink:hover { background: var(--ink-2); color: var(--bg); }
+.btn-ink:hover { background: var(--accent); color: var(--on-accent); }
 .btn-line { border: 1px solid var(--line); background: var(--card); color: var(--ink); }
 .btn-line:hover { border-color: var(--ink); }
 

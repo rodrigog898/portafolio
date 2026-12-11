@@ -25,13 +25,16 @@ const topics = ['Sitio web', 'Aplicación web o móvil', 'IA y agentes', 'Datos 
 const form = reactive({ name: '', email: '', phone: '', topic: 'Sitio web', message: '', website: '' })
 const status = ref<'idle' | 'sending' | 'sent' | 'error'>('idle')
 const error = ref('')
+// Time trap: the server ignores forms submitted only a few seconds after the page loaded
+let startedAt = 0
+onMounted(() => { startedAt = Date.now() })
 
 async function send() {
   if (status.value === 'sending') return
   status.value = 'sending'
   error.value = ''
   try {
-    await $fetch('/api/contact', { method: 'POST', body: { ...form } })
+    await $fetch('/api/contact', { method: 'POST', body: { ...form, elapsed: Date.now() - startedAt } })
     status.value = 'sent'
     Object.assign(form, { name: '', email: '', phone: '', message: '', topic: 'Sitio web' })
   } catch (e: unknown) {

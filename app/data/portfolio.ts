@@ -9,6 +9,8 @@ export const profile = {
   cv: '/cv/Rodrigo_Aravena_Cornejo.pdf',
   github: 'https://github.com/rodrigog898',
   linkedin: 'https://www.linkedin.com/in/rodrigo-alonso-aravena-cornejo-7b1219249/',
+  tiktok: 'https://www.tiktok.com/@gridor.dev',
+  instagram: 'https://www.instagram.com/rodrlscot/',
 }
 
 export const stats = [
